@@ -2,17 +2,11 @@
 <img src="https://img.shields.io/badge/02-CYBER-7B2CFF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/03-DIGITAL-00D9FF?style=for-the-badge"/></div>---
 
-<div align="center">"// DIGITAL IDENTITY"
+<div align="center">
 
 SANGSENIMANWARTEFAK
 
-Digital Security Researcher | Python Developer
-
-"Explore Technology • Research Security • Build Tools"
-
-</div>"// PROGRAMMING & TECHNOLOGY"
-
-<div align="center"><img src="https://skillicons.dev/icons?i=python,linux,bash,php,html,css,js,mysql,git,github,vscode&theme=dark" /></div>"// CYBER SECURITY"
+<div align="center"><img src="https://skillicons.dev/icons?i=python,linux,bash,php,html,css,js,mysql,git,github,vscode&theme=dark" /></div>
 
 <div align="center"><img src="https://img.shields.io/badge/WORDPRESS-21759B?style=flat-square&logo=wordpress&logoColor=white"/>
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -28,8 +22,6 @@ Digital Security Researcher | Python Developer
 - 🐧 Linux & Termux
 - ⌘ Digital Tool Development
 
-"// CURRENT STATUS"
-
 <div align="center"><img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-00FF9C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MODE-RESEARCH-00D9FF?style=for-the-badge"/><br><br>
 
@@ -39,10 +31,5 @@ Digital Security Researcher | Python Developer
 <img src="https://img.shields.io/badge/GITHUB-SangSenimanWartefak-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a><br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:301078,100:050510&height=110&section=footer" width="100%"/>SANGSENIMANWARTEFAK
-
-<sub><b>XPLOIT THE KNOWLEDGE · NOT THE SYSTEM</b></sub>
-
-"DIGITAL MIND // CYBER WORLD"
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:301078,100:050510&height=110&section=footer" width="100%"/>
 </div>
